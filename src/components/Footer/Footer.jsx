@@ -22,10 +22,8 @@ function Footer() {
           <div className="footer__about">
             <Logo variant="footer" />
             <p>
-              <p>
   A Digital Store reúne tênis para o esporte e o dia a dia, com modelos de diferentes
   marcas e estilos.
-              </p>
             </p>
             <ul className="footer__social">
               {socialLinks.map(({ name, href, icon }) => (
