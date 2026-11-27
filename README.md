@@ -4,6 +4,7 @@ Loja virtual de tênis desenvolvida em React como trabalho final do curso de Fro
 
 ## Equipe
 
+- Evelin Thalita Florencio Leite
 - Vicente Albuquerque Campos
 
 ## Tecnologias
