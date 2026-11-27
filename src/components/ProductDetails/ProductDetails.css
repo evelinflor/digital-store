@@ -1,0 +1,18 @@
+.product-details {
+  display: grid;
+  grid-template-columns: minmax(0, 700px) minmax(0, 1fr);
+  align-items: start;
+  gap: 40px;
+  padding-block: 8px 48px;
+}
+
+.product-details__feedback {
+  color: var(--dark-gray-2);
+  font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+  .product-details {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,145 @@
+.header {
+  background: var(--white);
+}
+
+.header__content {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  grid-template-areas:
+    'logo search auth cart'
+    'nav nav nav nav';
+  align-items: center;
+  column-gap: 40px;
+  row-gap: 32px;
+  padding-block: 28px 16px;
+}
+
+/* No desktop o menu "desaparece" do grid e seus filhos ocupam as áreas. */
+.header__menu {
+  display: contents;
+}
+
+.header__logo {
+  grid-area: logo;
+}
+
+.header__search {
+  grid-area: search;
+  display: flex;
+  justify-content: center;
+}
+
+.header__auth {
+  grid-area: auth;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header__signup {
+  color: var(--dark-gray-2);
+  font-size: 16px;
+  text-decoration: underline;
+}
+
+.header__signup:hover {
+  color: var(--primary);
+}
+
+.header__login {
+  width: 114px;
+  height: 40px;
+  padding: 0;
+}
+
+.header__cart {
+  grid-area: cart;
+  position: relative;
+}
+
+.header__badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  display: grid;
+  place-items: center;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--error);
+  color: var(--white);
+  font-size: 10px;
+}
+
+.header__nav {
+  grid-area: nav;
+}
+
+.header__toggle {
+  display: none;
+}
+
+@media (max-width: 1100px) {
+  .header__content {
+    column-gap: 20px;
+  }
+
+  .header__logo {
+    width: 190px;
+  }
+
+  .header__auth {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .header__content {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      'toggle logo cart'
+      'search search search'
+      'menu menu menu';
+    row-gap: 16px;
+    padding-block: 16px;
+  }
+
+  .header__toggle {
+    grid-area: toggle;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 6px;
+  }
+
+  .header__toggle span {
+    width: 22px;
+    height: 2px;
+    background: var(--dark-gray-2);
+  }
+
+  .header__logo {
+    justify-self: center;
+    width: 180px;
+  }
+
+  .header__cart {
+    margin-right: 8px;
+  }
+
+  .header__menu {
+    grid-area: menu;
+    display: none;
+    flex-direction: column-reverse;
+    gap: 24px;
+  }
+
+  .header__menu.is-open {
+    display: flex;
+  }
+
+  .header__auth {
+    padding-top: 24px;
+    border-top: 1px solid var(--light-gray-2);
+  }
+}

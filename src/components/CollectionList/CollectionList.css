@@ -1,0 +1,51 @@
+.collection-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.collection-list li {
+  position: relative;
+  container-type: inline-size;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.collection-list img {
+  width: 100%;
+}
+
+/* O título já faz parte da imagem; a etiqueta e o botão são posicionados em volta dele. */
+.collection-list__actions span {
+  position: absolute;
+  top: 7%;
+  left: 7%;
+  padding: 1cqi 4cqi;
+  border-radius: 20px;
+  background: var(--highlight);
+  color: var(--dark-gray);
+  font-size: 3cqi;
+  font-weight: 700;
+}
+
+.collection-list__actions a {
+  position: absolute;
+  bottom: 12%;
+  left: 7%;
+  padding: 2.2cqi 7cqi;
+  border-radius: 4px;
+  background: var(--light-gray-3);
+  color: var(--primary);
+  font-size: 3.5cqi;
+  font-weight: 700;
+}
+
+.collection-list__actions a:hover {
+  background: var(--white);
+}
+
+@media (max-width: 700px) {
+  .collection-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,36 @@
+.section {
+  padding-block: 24px;
+}
+
+.section__header {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.section__header--center {
+  justify-content: center;
+}
+
+.section__header--center .section__link {
+  position: absolute;
+  right: 0;
+}
+
+.section__title {
+  color: var(--dark-gray-2);
+  font-size: 24px;
+}
+
+.section__link {
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.section__link:hover {
+  color: var(--tertiary);
+}

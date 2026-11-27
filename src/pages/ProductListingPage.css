@@ -1,0 +1,32 @@
+.listing-page {
+  display: grid;
+  grid-template-columns: 308px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  padding-block: 32px 80px;
+}
+
+.listing-page__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.listing-page .listing-page__results {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 901px) {
+  .listing-page__results .product-listing {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .listing-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

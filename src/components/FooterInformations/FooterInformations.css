@@ -1,0 +1,15 @@
+.footer-informations h2 {
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.footer-informations ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.footer-informations a:hover {
+  text-decoration: underline;
+}

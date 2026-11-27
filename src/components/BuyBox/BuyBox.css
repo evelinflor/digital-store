@@ -1,0 +1,94 @@
+.buy-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.buy-box__name {
+  color: var(--dark-gray);
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.buy-box__reference {
+  margin-top: -8px;
+  color: var(--dark-gray-3);
+  font-size: 12px;
+}
+
+.buy-box__evaluation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.buy-box__stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--warning);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.buy-box__stars img {
+  width: 14px;
+  height: 14px;
+}
+
+.buy-box__rating {
+  color: var(--light-gray);
+  font-size: 14px;
+}
+
+.buy-box__prices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.buy-box__price {
+  color: var(--dark-gray-2);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.buy-box__price.is-old {
+  color: var(--light-gray-2);
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: line-through;
+}
+
+.buy-box__label {
+  margin-bottom: 4px;
+  color: var(--light-gray);
+  font-size: 14px;
+}
+
+.buy-box__description {
+  color: var(--dark-gray-2);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.buy-box__button {
+  width: 220px;
+  height: 48px;
+  margin-top: 8px;
+  border-radius: 8px;
+  background: var(--warning);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 700;
+  transition: filter 0.2s;
+}
+
+.buy-box__button:hover {
+  filter: brightness(0.92);
+}

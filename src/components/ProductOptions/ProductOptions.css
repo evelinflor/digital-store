@@ -1,0 +1,68 @@
+.product-options {
+  border: none;
+}
+
+.product-options legend {
+  margin-bottom: 8px;
+  color: var(--dark-gray-3);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.product-options__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.product-options__item {
+  display: grid;
+  place-items: center;
+  background: var(--white);
+}
+
+.product-options__item--square {
+  min-width: 46px;
+  height: 46px;
+  border: 1px solid var(--light-gray-2);
+}
+
+.product-options__item--circle {
+  width: 31px;
+  height: 31px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+}
+
+.product-options__item--text {
+  color: var(--dark-gray-2);
+  font-size: 24px;
+}
+
+.product-options__item--square.product-options__item--text {
+  padding-inline: 6px;
+}
+
+/* No círculo (31px) o texto precisa ser menor para caber. */
+.product-options__item--circle.product-options__item--text {
+  border-color: var(--light-gray-2);
+  font-size: 14px;
+}
+
+.product-options__color {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.product-options__item--square .product-options__color {
+  min-width: 40px;
+}
+
+.product-options__item--circle .product-options__color {
+  border: 2px solid var(--white);
+}
+
+.product-options__item.is-selected {
+  border: 2px solid var(--primary);
+}
