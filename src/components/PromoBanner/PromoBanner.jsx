@@ -13,14 +13,12 @@ function PromoBanner() {
           <p className="promo-banner__label">Oferta especial</p>
           <h2>Air Jordan edição de colecionador</h2>
           <p>
-            <p>
              Um clássico do basquete que ganhou as ruas. Confira os modelos Jordan disponíveis
              na loja.
-           </p>
           </p>
           <Link to="/products?filter=jordan" className="button-primary">
             Ver Oferta
-          </Link>s
+          </Link>
         </div>
       </div>
     </section>
